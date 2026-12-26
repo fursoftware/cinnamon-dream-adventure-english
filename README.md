@@ -28,7 +28,7 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 | CRC32 | `5A2CADA1` |
 | SHA-1 | `ffa0b28b9cf3e3a96713b41abca4c076123702ea` |
 
-1. Download the `.bps` file from the [`patch`](patch) folder.
+1. Download the `.bps` file from the [latest release](../../releases/latest).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
 4. Play the new ROM in a GBA emulator, or on real hardware with a flashcart (not tested).
