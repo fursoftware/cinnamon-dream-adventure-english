@@ -47,6 +47,11 @@ The patched ROM should be 8,388,608 bytes with CRC32 `7400095D`. It is bigger th
 
 Found a bug or some leftover Japanese? Please open an [issue](../../issues) and say where you were in the game. A screenshot helps a lot.
 
+## More Cinnamoroll in English
+
+- [Cinnamon: Fluffy Mission](https://github.com/fursoftware/cinnamon-fluffy-mission-english)
+- [Cinnamoroll: Here I Am!](https://github.com/fursoftware/cinnamoroll-here-i-am-english)
+
 ## Changes
 
 - **v1.0:** First public release.
